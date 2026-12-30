@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Lens barrel ring silhouette aligned with foreground geometry -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#000000"
+        android:strokeWidth="5.2"
+        android:pathData="M54,35.6 A18.4,18.4 0 1,0 54,72.4 A18.4,18.4 0 1,0 54,35.6 Z" />
+
+    <!-- Center lens core dot -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M54,47.3 A6.7,6.7 0 1,0 54,60.7 A6.7,6.7 0 1,0 54,47.3 Z" />
+
+    <!-- Top-left flash indicator dot (inside 66dp safe zone) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M33.8,32.0 A2.6,2.6 0 1,0 33.8,37.2 A2.6,2.6 0 1,0 33.8,32.0 Z" />
+</vector>

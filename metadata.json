@@ -1,0 +1,6 @@
+{
+  "name": "Lucum",
+  "description": "Professional adaptive Android Camera2 application with manual pro controls, RAW DNG capture, 3D LUTs, color profiles, and video recording.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
